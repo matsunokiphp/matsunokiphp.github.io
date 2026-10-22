@@ -94,6 +94,24 @@ footer{
 .footer-right a:hover{
     text-decoration:underline;
 }
+
+/* 最新投稿 */
+.social-feed{
+    max-width:1100px;
+    margin:60px auto 0;
+    padding:0 20px;
+}
+
+.social-feed h2{
+    border-left:5px solid white;
+    padding-left:10px;
+}
+
+.social-feed iframe{
+    display:block;
+    margin:25px auto 0;
+    max-width:100%;
+}
 </style>
 
 </head>
@@ -138,6 +156,16 @@ footer{
         <a href="#top">PAGE TOP ↑</a>
     </div>
 </footer>
+    <section class="social-feed">
+    <h2>最新の投稿</h2>
+
+    <iframe
+        style="width:340px; height:495px; border:none;"
+        src="https://meax.jp/enable/profile/?id=1363&type=latest-post"
+        title="テクロステージの最新投稿"
+        loading="lazy">
+    </iframe>
+</section>
 
 </body>
 </html>
